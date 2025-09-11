@@ -43,9 +43,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BMPImage.cs" />
+    <Compile Include="F5.cs" />
+    <Compile Include="ImageSection.cs" />
+    <Compile Include="ISteg.cs" />
+    <Compile Include="JPEGImage.cs" />
+    <Compile Include="Program2.cs" />
     <Compile Include="StegoMaker.cs" />
     <Compile Include="DatabaseUtils.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="WAVSteg.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
@@ -60,6 +67,12 @@
       <Isolated>False</Isolated>
       <EmbedInteropTypes>False</EmbedInteropTypes>
     </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Class Library\Class Library\Class Library.csproj">
+      <Project>{64e2b8ed-c528-42e5-8846-53e4f5d5461a}</Project>
+      <Name>Class Library</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

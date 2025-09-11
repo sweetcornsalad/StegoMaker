@@ -3,7 +3,7 @@ using System;
 using System.Data.OleDb;
 using System.IO;
 
-namespace prjCreateDatabase
+namespace databaseutils_test
 {
     public static class DatabaseUtilities
     {

@@ -7,7 +7,7 @@ using System.Runtime.Remoting;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace prjCreateDatabase
+namespace databaseutils_test
 {
     internal class DatabaseTest
     {
